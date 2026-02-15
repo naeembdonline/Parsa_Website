@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PARSA - Premium Smart Bukhoor & Quran Speaker in Bangladesh. Experience luxury spiritual lifestyle products.">
+  <meta name="keywords" content="Electric Bukhoor Bangladesh, Smart Quran Speaker Dhaka, Parsa Life, Islamic Luxury Gifts, Electric Oud Burner">
+  <title>PARSA | Premium Smart Bukhoor & Quran Speaker in Bangladesh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+      --premium-black: #050505;
+    }
+    body {
+      font-family: 'Inter', 'Hind Siliguri', sans-serif;
+      background-color: var(--premium-black);
+      color: #F5F5F5;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+    .font-urdu {
+      font-family: 'Noto Nastaliq Urdu', serif;
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+    }
+    .gold-text-gradient {
+      background: linear-gradient(135deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(25px);
+      border: 1px solid rgba(212, 175, 55, 0.1);
+    }
+    .mandala-rotate {
+      animation: rotate 240s linear infinite;
+    }
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .product-float {
+      animation: float 8s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-25px); }
+    }
+    .animate-shimmer {
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+      background-size: 200% 100%;
+      animation: shimmer 3s infinite;
+    }
+    @keyframes shimmer {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: #050505; }
+    ::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
